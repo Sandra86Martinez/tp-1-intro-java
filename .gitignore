@@ -1,0 +1,7 @@
+/build/
+*.class
+/build/
+/nbproject/private/
+/dist/
+/nbdist/
+/*.iml
